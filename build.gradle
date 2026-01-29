@@ -39,6 +39,7 @@ tasks.withType(JavaCompile).configureEach {
 
 tasks.withType(JavaExec).configureEach {
 	jvmArgs += ['--enable-preview']
+	standardInput = System.in
 }
 
 tasks.withType(Test).configureEach {
